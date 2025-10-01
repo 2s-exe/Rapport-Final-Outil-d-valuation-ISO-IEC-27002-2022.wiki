@@ -1,4 +1,4 @@
-# Understanding of SHB header
+# Compréhension de l'en‐tête SHB
 
 ## 1. Quels formats de fichiers sont couramment utilisés pour stocker les captures réseau (par exemple, .pcap, .pcapng) ?
 
